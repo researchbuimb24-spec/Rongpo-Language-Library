@@ -1,0 +1,38 @@
+{
+  "language": "Rongpo",
+  "iso_639_3": "rnp",
+  "glottocode": "rong1264",
+  "dialects": ["marchha", "tolchha"],
+  "status": "typological_schema_pending_fieldwork_verification",
+  "notes": "Based on general West Himalayish typological descriptions (cf. Zoller 1983). Verify exact contrastive phonemes, aspiration, voicing, nasalization, and any tone/pitch-accent contrasts with native speakers of both Marchha and Tolchha.",
+  "vowels": {
+    "oral": [
+      {"ipa": "i", "latin": "i", "devanagari": "इ / ि", "notes": "high front"},
+      {"ipa": "e", "latin": "e", "devanagari": "ए / े", "notes": "mid front"},
+      {"ipa": "a", "latin": "a", "devanagari": "अ / आ", "notes": "low central; check length contrast"},
+      {"ipa": "ɔ", "latin": "o", "devanagari": "ऑ / ओ", "notes": "open-mid back (noted in Zoller's 'Raṅ Pɔ Bhāsa')"},
+      {"ipa": "o", "latin": "o", "devanagari": "ओ / ो", "notes": "mid back"},
+      {"ipa": "u", "latin": "u", "devanagari": "उ / ु", "notes": "high back"},
+      {"ipa": "ə", "latin": "a", "devanagari": "अ", "notes": "central schwa (check phonemic status)"}
+    ],
+    "nasalization_present": "verify_with_native_speaker",
+    "length_contrast": "verify_with_native_speaker"
+  },
+  "consonants": {
+    "stops": {
+      "bilabial": ["p", "pʰ", "b", "bʰ"],
+      "alveolar_dental": ["t", "tʰ", "d", "dʰ"],
+      "retroflex": ["ʈ", "ʈʰ", "ɖ", "ɖʰ"],
+      "velar": ["k", "kʰ", "ɡ", "ɡʰ"]
+    },
+    "affricates": ["ts", "tsʰ", "dz", "tɕ", "tɕʰ", "dʑ"],
+    "nasals": ["m", "n", "ɳ", "ɲ", "ŋ"],
+    "fricatives": ["s", "ʂ", "ɕ", "h"],
+    "liquids_and_glides": ["r", "l", "j", "w"]
+  },
+  "orthography_mapping": {
+    "primary_script": "devanagari",
+    "secondary_script": "latin",
+    "word_final_halant_policy": "preserve_explicit_halant_for_final_consonants"
+  }
+}

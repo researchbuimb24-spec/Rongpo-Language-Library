@@ -1,0 +1,43 @@
+{
+  "language": "Rongpo",
+  "iso_639_3": "rnp",
+  "status": "structural_template_needs_elicitation",
+  "notes": "West Himalayish languages commonly exhibit person/number verb agreement (pronominalization), tense-aspect-mood markers, negation, and honorific forms. Populate exact affixes ONLY after native-speaker verification or permissioned grammar extraction.",
+  "dimensions": {
+    "person": ["1", "2", "3"],
+    "number": ["sg", "du", "pl"],
+    "politeness": ["plain", "honorific"],
+    "tam": ["present_imperfective", "past_perfective", "future_irrealis", "imperative", "progressive", "habitual"],
+    "polarity": ["affirmative", "negative"]
+  },
+  "template_slots": {
+    "stem": null,
+    "negation_marker": null,
+    "tam_suffix": null,
+    "agreement_suffix": null,
+    "honorific_marker": null,
+    "evidential_marker": null
+  },
+  "core_verbs_to_elicit": [
+    {"english": "to be", "hindi": "होना", "status": "needs_elicitation", "conjugations": {}},
+    {"english": "to go", "hindi": "जाना", "status": "needs_elicitation", "conjugations": {}},
+    {"english": "to come", "hindi": "आना", "status": "needs_elicitation", "conjugations": {}},
+    {"english": "to eat", "hindi": "खाना", "status": "needs_elicitation", "conjugations": {}},
+    {"english": "to drink", "hindi": "पीना", "status": "needs_elicitation", "conjugations": {}},
+    {"english": "to sleep", "hindi": "सोना", "status": "needs_elicitation", "conjugations": {}},
+    {"english": "to see", "hindi": "देखना", "status": "needs_elicitation", "conjugations": {}},
+    {"english": "to hear", "hindi": "सुनना", "status": "needs_elicitation", "conjugations": {}},
+    {"english": "to speak", "hindi": "बोलना", "status": "needs_elicitation", "conjugations": {}},
+    {"english": "to do", "hindi": "करना", "status": "needs_elicitation", "conjugations": {}},
+    {"english": "to give", "hindi": "देना", "status": "needs_elicitation", "conjugations": {}},
+    {"english": "to take", "hindi": "लेना", "status": "needs_elicitation", "conjugations": {}},
+    {"english": "to know", "hindi": "जानना", "status": "needs_elicitation", "conjugations": {}},
+    {"english": "to want", "hindi": "चाहना", "status": "needs_elicitation", "conjugations": {}},
+    {"english": "to sit", "hindi": "बैठना", "status": "needs_elicitation", "conjugations": {}},
+    {"english": "to stand", "hindi": "खड़ा होना", "status": "needs_elicitation", "conjugations": {}},
+    {"english": "to walk", "hindi": "चलना", "status": "needs_elicitation", "conjugations": {}},
+    {"english": "to run", "hindi": "दौड़ना", "status": "needs_elicitation", "conjugations": {}},
+    {"english": "to bring", "hindi": "लाना", "status": "needs_elicitation", "conjugations": {}},
+    {"english": "to live", "hindi": "रहना", "status": "needs_elicitation", "conjugations": {}}
+  ]
+}

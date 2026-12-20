@@ -1,0 +1,51 @@
+{
+  "word_order": "SOV",
+  "head_direction": "head-final",
+  "adposition_type": "postposition",
+  "honorifics_supported": true,
+  "classifiers_status": "limited_measure_words_verify_with_native_speaker",
+  "case_markers": {
+    "ERG": {"devanagari": null, "latin": null, "status": "needs_elicitation", "hindi_equivalents": ["ने"]},
+    "DAT": {"devanagari": null, "latin": null, "status": "needs_elicitation", "hindi_equivalents": ["को"]},
+    "GEN": {"devanagari": null, "latin": null, "status": "needs_elicitation", "hindi_equivalents": ["का", "की", "के"]},
+    "LOC": {"devanagari": null, "latin": null, "status": "needs_elicitation", "hindi_equivalents": ["में", "पर"]},
+    "ABL": {"devanagari": null, "latin": null, "status": "needs_elicitation", "hindi_equivalents": ["से"]},
+    "INS": {"devanagari": null, "latin": null, "status": "needs_elicitation", "hindi_equivalents": ["से", "द्वारा"]},
+    "COM": {"devanagari": null, "latin": null, "status": "needs_elicitation", "hindi_equivalents": ["के साथ", "संग"]}
+  },
+  "english_prepositions": {
+    "in": "LOC",
+    "at": "LOC",
+    "on": "LOC",
+    "to": "DAT",
+    "for": "DAT",
+    "from": "ABL",
+    "with": "COM",
+    "by": "INS",
+    "of": "GEN"
+  },
+  "english_subject_pronouns": ["i", "you", "he", "she", "we", "they", "it"],
+  "english_auxiliaries_and_verbs": [
+    "am", "is", "are", "was", "were",
+    "go", "goes", "went", "come", "comes", "came",
+    "eat", "eats", "ate", "drink", "drinks", "drank",
+    "see", "sees", "saw", "hear", "hears", "heard",
+    "speak", "speaks", "spoke", "say", "says", "said",
+    "do", "does", "did", "give", "gives", "gave",
+    "take", "takes", "took", "know", "knows", "knew",
+    "want", "wants", "wanted", "love", "loves", "loved",
+    "like", "likes", "liked", "read", "reads",
+    "write", "writes", "wrote", "buy", "buys", "bought",
+    "sell", "sells", "sold", "live", "lives", "lived",
+    "work", "works", "worked", "sit", "sits", "sat",
+    "stand", "stands", "stood", "walk", "walks", "walked",
+    "run", "runs", "ran", "sleep", "sleeps", "slept",
+    "bring", "brings", "brought", "carry", "carries", "carried"
+  ],
+  "hindi_question_words": ["क्या", "कौन", "कहाँ", "कब", "क्यों", "कैसे", "कितना", "कितनी", "कितने"],
+  "english_question_words": ["what", "who", "where", "when", "why", "how", "which", "whose"],
+  "hindi_negation_words": ["नहीं", "मत", "न"],
+  "english_negation_words": ["not", "no", "never", "don't", "do not"],
+  "morphology_suffixes_en": ["ing", "ed", "es", "s"],
+  "morphology_suffixes_hi": ["ों", "ाएँ", "ियां", "ियाँ", "ना", "ता", "ती", "ते", "या", "ये", "यी"]
+}
